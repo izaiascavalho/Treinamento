@@ -1,0 +1,35 @@
+* {
+    margin: 20px;
+    padding: 0;
+    box-sizing: initial;
+   
+}
+
+.div-dad {
+    background-color: red;
+    width: 350px;
+    height: 350px;
+}
+
+.div-son {
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+}
+.novo {
+    height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+}
+.input {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+p::first-letter{
+    color: blue;
+}
+p::after{
+    color: brown;
+}
